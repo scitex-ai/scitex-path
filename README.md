@@ -166,7 +166,7 @@ sp.get_spath(filename) / sp.mk_spath(filename)
 the umbrella with `pip install scitex[path]` to use as
 `scitex.path` (Python) or `scitex path ...` (CLI).
 
->Four Freedoms for Research
+>Four Freedoms for Scientific Research
 >
 >0. The freedom to **run** your research anywhere — your machine, your terms.
 >1. The freedom to **study** how every step works — from raw data to final manuscript.
