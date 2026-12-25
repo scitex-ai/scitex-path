@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Runs INSIDE the reused scitex-ci SIF (apptainer exec — invoked via
-# exec-in-sif.sh). Publishes ./dist/* to PyPI via MANUAL OIDC Trusted
+# the shared sif-exec action). Publishes ./dist/* to PyPI via MANUAL OIDC Trusted
 # Publishing, then twine upload.
 #
 # WHY manual OIDC (not pypa/gh-action-pypi-publish): that action is a Docker
