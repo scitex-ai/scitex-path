@@ -37,10 +37,33 @@
 ## Quick Start
 
 ```python
+from pathlib import Path
+
+from scitex_path import find_file
+
+study = Path("example-study")
+study.mkdir(exist_ok=True)
+(study / "trial-a.csv").write_text("reading\n12\n", encoding="utf-8")
+(study / "notes.txt").write_text("A practice measurement.\n", encoding="utf-8")
+
+for path in find_file(study, "*.csv"):
+    print(path)
+```
+
+It prints:
+
+```text
+example-study/trial-a.csv
+```
+
+### More functions
+
+```python
 import scitex_path as sp
 
+# Run find_git_root in a Git checkout; example-study is the folder created above.
 git_root = sp.find_git_root()
-matches = sp.find_file("/data/project", "*.csv")
+matches = sp.find_file("example-study", "*.csv")
 ```
 
 ## Demo
